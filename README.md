@@ -1,6 +1,6 @@
-# 📷 BatchImage Studio
+# 📷 Batch Image Studio
 
-**BatchImage Studio** is a powerful and blazing-fast desktop application designed for batch image processing, compression, and conversion. Built for solo creators, developers, and designers who need to prepare high-quality visual assets quickly and efficiently without compromising their private data.
+**Batch Image Studio** is a powerful and blazing-fast desktop application designed for batch image processing, compression, and conversion. Built for solo creators, developers, and designers who need to prepare high-quality visual assets quickly and efficiently without compromising their private data.
 
 ---
 
